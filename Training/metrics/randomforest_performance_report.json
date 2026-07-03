@@ -1,0 +1,148 @@
+{
+  "model_name": "Random Forest",
+  "target": "Décision_GO_NO_GO",
+  "training_time_seconds": 2.370154400006868,
+  "prediction_time_seconds": 0.3692436999990605,
+  "baseline_metrics": {
+    "accuracy": 0.5433333333333333,
+    "precision_macro": 0.27166666666666667,
+    "recall_macro": 0.5,
+    "f1_macro": 0.35205183585313177,
+    "confusion_matrix": [
+      [
+        0,
+        274
+      ],
+      [
+        0,
+        326
+      ]
+    ],
+    "classification_report": {
+      "GO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 274.0
+      },
+      "NO-GO": {
+        "precision": 0.5433333333333333,
+        "recall": 1.0,
+        "f1-score": 0.7041036717062635,
+        "support": 326.0
+      },
+      "accuracy": 0.5433333333333333,
+      "macro avg": {
+        "precision": 0.27166666666666667,
+        "recall": 0.5,
+        "f1-score": 0.35205183585313177,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.2952111111111111,
+        "recall": 0.5433333333333333,
+        "f1-score": 0.3825629949604032,
+        "support": 600.0
+      }
+    },
+    "roc_auc": 0.5
+  },
+  "model_metrics": {
+    "accuracy": 0.6283333333333333,
+    "precision_macro": 0.6304560786365508,
+    "recall_macro": 0.6311965429223949,
+    "f1_macro": 0.6281587745358238,
+    "confusion_matrix": [
+      [
+        182,
+        92
+      ],
+      [
+        131,
+        195
+      ]
+    ],
+    "classification_report": {
+      "GO": {
+        "precision": 0.5814696485623003,
+        "recall": 0.6642335766423357,
+        "f1-score": 0.6201022146507666,
+        "support": 274.0
+      },
+      "NO-GO": {
+        "precision": 0.6794425087108014,
+        "recall": 0.598159509202454,
+        "f1-score": 0.636215334420881,
+        "support": 326.0
+      },
+      "accuracy": 0.6283333333333333,
+      "macro avg": {
+        "precision": 0.6304560786365508,
+        "recall": 0.6311965429223949,
+        "f1-score": 0.6281587745358238,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.6347015692429859,
+        "recall": 0.6283333333333333,
+        "f1-score": 0.628857009725862,
+        "support": 600.0
+      }
+    },
+    "roc_auc": 0.6551318794500918,
+    "training_time_seconds": 2.370154400006868,
+    "prediction_time_seconds": 0.3692436999990605
+  },
+  "tuned_metrics": {
+    "accuracy": 0.635,
+    "precision_macro": 0.6507479861910241,
+    "recall_macro": 0.6451905422954637,
+    "f1_macro": 0.6336066876538837,
+    "confusion_matrix": [
+      [
+        209,
+        65
+      ],
+      [
+        154,
+        172
+      ]
+    ],
+    "classification_report": {
+      "GO": {
+        "precision": 0.5757575757575758,
+        "recall": 0.7627737226277372,
+        "f1-score": 0.6562009419152276,
+        "support": 274.0
+      },
+      "NO-GO": {
+        "precision": 0.7257383966244726,
+        "recall": 0.5276073619631901,
+        "f1-score": 0.61101243339254,
+        "support": 326.0
+      },
+      "accuracy": 0.635,
+      "macro avg": {
+        "precision": 0.6507479861910241,
+        "recall": 0.6451905422954637,
+        "f1-score": 0.6336066876538837,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.6572471550952564,
+        "recall": 0.635,
+        "f1-score": 0.631648518951234,
+        "support": 600.0
+      }
+    },
+    "roc_auc": 0.6485155165465049,
+    "best_params": {
+      "model__n_estimators": 150,
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 4,
+      "model__max_depth": 8
+    }
+  },
+  "model_path": "C:\\Users\\Home\\Desktop\\Nexora AI\\Training\\models\\randomforest_decision_model.joblib",
+  "conclusion": "Use tuned model if it improves macro F1 and remains stable across cross validation."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "An AI-powered project portfolio tracker, predictive risk analytics dashboard, and parameter configuration workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
